@@ -1,0 +1,79 @@
+
+.sectionRDV .supportRDV{
+    background-color: var(--background);
+   height: 100vh;
+    max-width: 100%;
+    border-radius: 15px;
+    padding: 20px;
+    
+
+}
+.contact{
+     background-color: rgba(48, 111, 246, 0.871);
+     padding: 25px;
+     border-radius: 15px;
+     display: flex;
+     width: 60rem;
+     border: none;
+     margin: 10px 60px;
+}
+.boxImgContact img{
+    display: block;
+    height: 50vh;
+    min-width: 40%;
+    border: none;
+}
+form{
+   border: none;
+    max-width: 600px;
+   
+}
+form h1{
+    margin:40px 0  45px 0;
+    color: #ffff;
+
+}
+form div{
+   
+    margin-bottom: 25px;
+    width: 500px;
+    display: flex;
+    justify-content: space-between;
+    
+    
+}
+form input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+     width: 100%;
+    box-sizing:border-box ;
+}
+form .nomPre{
+    width: 100%;
+}
+.inputgroup {
+   display: flex;
+   justify-content: space-between;
+}
+
+.inputgroup input{
+    width: 48%;
+}
+.ligne button{
+padding: 10px 25px;
+font-weight: bold;
+cursor: pointer;
+border-radius: 20px;
+border: none;
+color: #000;
+}
+
+textarea {
+  width: 500px;            /* largeur fixe souhaitée */
+  height: 150px;           /* hauteur fixe (optionnel) */
+  box-sizing: border-box;  /* inclut le padding et la bordure dans les 350px */
+  resize: none;        
+  border-radius: 10px;   
+  padding: 10px;
+}

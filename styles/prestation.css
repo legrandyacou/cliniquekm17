@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    --background: rgb(229, 237, 237);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--background);
+    color: #1f2d3d;
+}
+
+.titlePrestation{
+    text-align: center;
+    width: 100%;
+    padding: 40px 20px 10px;
+    font-size: 2rem;
+    color: rgba(48, 111, 246, 0.871);
+}
+
+.cardPrestation{
+    padding: 30px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 12px;
+    height: 180px;
+    border-radius: 14px;
+    background-color: #ffffff;
+    
+    box-shadow: 0 4px 10px rgba(48, 111, 246, 0.15);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.service:hover{
+    transform: translateY(-6px);
+    background-color: rgba(48, 111, 246, 0.871);
+    color: #ffffff;
+    box-shadow: 0 8px 18px rgba(48, 111, 246, 0.35);
+}
+
+.service i{
+    font-size: 2.2rem;
+    color: rgba(48, 111, 246, 0.871);
+    transition: color 0.25s ease;
+}
+
+.service:hover i{
+    color: #ffffff;
+}
+
+.service h3{
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+}
+.affichageService{
+    padding-top: 40px;
+}
+.boxHero{
+    display: flex;
+    justify-content: center;
+   
+}
+.box-service{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px;
+    
+}
+.box-service .info{
+    height: 50vh;
+    padding: 0 20px 20px 20px ;
+    
+}
+.info h2{
+    color:rgba(48, 111, 246, 0.871) ;
+}
+.info button{
+    background-color:rgba(48, 111, 246, 0.871);
+    padding: 15px;
+    font-weight: 700;
+    margin-top: 50px;
+    border: none;
+    border-radius: 15px;
+    color: #ffffff;
+}
+.box-service p{
+    margin-top: 30px;
+}
+.hero{
+    background-image: url("../imgs/creative-collage-telehealth-consultation.jpg");
+    height: 30vh;
+    width: 80%;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+}
+.ilustration img{
+   display: block;
+   height: 50vh;
+   max-width: 100%;
+   border-radius: 15px;
+}
