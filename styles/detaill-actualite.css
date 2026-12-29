@@ -1,0 +1,78 @@
+/* style-detail-actualite.css
+   Styles réservés à la page detail-actualite.php,
+   dans l'esprit de tes autres fichiers CSS séparés par section. */
+
+.actu-detail {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Fil d'Ariane (navigation en haut) */
+.actu-fil {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #777;
+}
+
+.actu-fil a {
+    color: #0077aa;
+    text-decoration: none;
+}
+
+.actu-fil a:hover {
+    text-decoration: underline;
+}
+
+/* Image principale */
+.actu-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Titre et date */
+.actu-entete {
+    margin-top: 20px;
+}
+
+.actu-entete h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.actu-date {
+    font-size: 14px;
+    color: #999;
+    font-style: italic;
+}
+
+/* Texte de l'actualité */
+.actu-contenu {
+    margin-top: 20px;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Lien pour revenir en arrière */
+.actu-retour {
+    display: inline-block;
+    margin-top: 30px;
+    color: #0077aa;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.actu-retour:hover {
+    text-decoration: underline;
+}
+
+/* Message d'erreur si l'actualité n'existe pas */
+.actu-erreur {
+    color: #cc0000;
+    font-weight: bold;
+    margin-top: 20px;
+}
